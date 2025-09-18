@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Wars</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="icon/logo.png" />
+    <link href="https://fonts.cdnfonts.com/css/star-wars" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="lobby">
+	  <section class="lobby__content">
+        <img src="img/example.jpeg" alt="Fondo temático Star Wars" class="lobby__img" />
+  
+        <button class="lobby__btn">PLAY</button>
+  
+        <p class="lobby__text">Enjoy the game and may the Force be with you!</p>
+      </section>
+
+      <div id="win" class="modal">
+        <div class="modal-content animate" action="/action_page.php">
+          <div class="container-modal">
+            <h1 class="container-modal__title">You beat the game!</h1>
+            <h2 class="container-modal__time"></h2>
+            <h2 class="container-modal__successes"></h2>
+            <button class="container-modal__button">
+              <a href="https://memory-wars.netlify.app">Replay</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="div-sound">
+		<div class="audio1">
+		  <p class="text-sound">Background sound:</p>
+		  <img
+			src="icon/volume-high-solid.svg"
+			class="fa-solid"
+			alt=""
+			id="fondo"
+		  />
+		</div>
+		<div class="audio2">
+		  <p class="text-sound">Effect sound:</p>
+		  <img
+			src="icon/volume-high-solid.svg"
+			class="fa-solid"
+			alt=""
+			id="efecto"
+		  />
+		</div>
+	  </div>
+
+      <footer class="footer">
+        <p class="footer__text">Website created by <span class="green">Wilker Vivas</span></p>
+
+        <div class="footer__contact">
+          <p class="footer__contact-title">Contact:</p>
+          <ul class="footer__socials">
+            <li>
+              <a
+                href="https://github.com/wilker31vivas"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer__link"
+              >
+                <img
+                  src="../icon/github.svg"
+                  alt="GitHub"
+                  class="footer__icon"
+                />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/wilker-vivas-531965234/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer__link"
+              >
+                <img
+                  src="../icon/linkedin.svg"
+                  alt="LinkedIn"
+                  class="footer__icon"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+      
+    </div>
+    <audio src="./audio/sound.mp3" id="audio" type="audio/mp3"></audio>
+    <audio src="./audio/theme.mp3" id="audioFondo" type="audio/mp3"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
